@@ -4,13 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#05060f">
-  <meta name="description" content="Космос ближе: интерактивный атлас 37 небесных объектов. Рассмотри планеты и спутники, познакомься со звёздами и проверь космическую интуицию.">
+  <meta name="description" content="Космос ближе: интерактивный атлас 37 небесных объектов и путь в астрофизику. Узнай, где учиться, кем работать и с чего начать.">
   <title>Космос ближе — исследуй Вселенную</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='16'%20fill='%2305060f'/%3E%3Cpath%20d='M32%207%2038%2026%2057%2032%2038%2038%2032%2057%2026%2038%207%2032%2026%2026Z'%20fill='%23ffd27a'/%3E%3C/svg%3E" type="image/svg+xml">
   <link rel="preload" as="image" href="images/portraits-v6/hero-saturn.webp" fetchpriority="high">
   <link rel="preload" as="font" href="fonts/manrope-v6.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="fonts/cormorant-v6.woff2" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="astrophysics.css?v=7">
   <script defer src="visuals.js?v=6"></script>
   <script defer src="script.js?v=6"></script>
 </head>
@@ -24,7 +25,7 @@
     <a href="#home" class="brand" aria-label="Космос ближе — в начало"><span class="brand-star">✦</span><span>космос<span class="brand-second">ближе</span></span></a>
     <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню"><span></span><span></span></button>
     <nav id="main-nav" aria-label="Основная навигация">
-      <a href="#explore">Исследовать</a><a href="#objects">Планеты</a><a href="#stars">Звёзды</a><a href="#play">Играть <span><svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></span></a><a href="#observatory">Обсерватория</a>
+      <a href="#explore">Исследовать</a><a href="#objects">Планеты</a><a href="#stars">Звёзды</a><a href="#play">Играть <span><svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></span></a><a href="#astrophysics">Путь в астрофизику</a><a href="#observatory">Обсерватория</a>
     </nav>
     <span class="header-note"><i></i> любопытство на орбите</span>
   </header>
@@ -38,6 +39,7 @@
         <h1 id="hero-title">Космос <em>ближе,</em><br>чем кажется<span class="title-dot">.</span></h1>
         <p class="hero-description">Подлети к планетам, рассмотри звёзды<br class="desktop-break"> и открой для себя астрофизику.</p>
         <div class="hero-actions"><a href="#explore" class="button button-light">Начать исследование <span><svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></span></a><a href="#objects" class="text-link">Что здесь можно открыть? <span><svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></span></a></div>
+        <a class="hero-career-link" href="#astrophysics">Хочешь изучать космос профессионально? <span>Путь в астрофизику</span></a>
       </div>
       <div class="hero-bottom"><span>ИССЛЕДУЙ ВСЕЛЕННУЮ ВМЕСТЕ С НАМИ</span><a href="#explore" aria-label="Перейти к галактике" class="scroll-hint"><i></i> Листай к открытиям</a><span>АЛМАТЫ · ПЛАНЕТА ЗЕМЛЯ</span></div>
     </section>
@@ -88,6 +90,57 @@
     <section id="play" class="section play-section" aria-labelledby="play-title">
       <div class="quiz-intro reveal"><p class="eyebrow">ДОВЕРЬСЯ ЛЮБОПЫТСТВУ</p><h2 id="play-title">Что ты знаешь<br><em>о космосе?</em></h2><p>Семь маленьких открытий.<br>Без таймера. С объяснениями.<br>Можно ошибаться — так интереснее.</p><span class="quiz-decoration" aria-hidden="true">✧</span></div>
       <div class="quiz-card" id="quiz-card"><div class="quiz-top"><span class="eyebrow">КОСМИЧЕСКАЯ ИНТУИЦИЯ</span><span id="quiz-counter">01 / 07</span></div><div class="quiz-progress" aria-hidden="true"><i id="quiz-progress-bar"></i></div><div class="quiz-symbol" id="quiz-symbol" aria-hidden="true">☾</div><h3 id="quiz-question">Какой объект — естественный спутник Земли?</h3><div id="quiz-answers" class="quiz-answers"></div><div id="quiz-feedback" class="quiz-feedback" role="status" aria-live="polite" hidden></div><button id="quiz-next" class="button button-light" hidden>Следующий вопрос <span><svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></span></button><div id="quiz-result" hidden></div></div>
+    </section>
+
+    <section id="astrophysics" class="section career-section" aria-labelledby="career-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">ОТ ЛЮБОПЫТСТВА — К ПРОФЕССИИ</p><h2 id="career-title">Путь<br><em>в астрофизику.</em></h2></div>
+        <p class="career-intro">За красивыми снимками — люди, которые задают вопросы, пишут код и исследуют Вселенную. Здесь можно понять, как присоединиться к ним.</p>
+      </div>
+      <nav class="career-jumps" aria-label="В разделе «Путь в астрофизику»"><a href="#career-study">Где учиться</a><a href="#career-work">Кем работать</a><a href="#career-myths">Миф или факт</a></nav>
+
+      <div id="career-study" class="career-study" aria-labelledby="career-study-title">
+        <div class="career-university">
+          <p class="eyebrow">ГДЕ УЧИТЬСЯ · АЛМАТЫ</p>
+          <h3 id="career-study-title">КазНУ<br><em>имени аль-Фараби</em></h3>
+          <p class="career-program">Физика и астрономия</p><p class="career-code">Бакалавриат · 6B05306</p>
+          <p>Физико-технический факультет, кафедра электроники и астрофизики. В программе — общая астрономия, физика звёзд и компьютерное моделирование.</p>
+          <a class="button button-light" href="https://farabi.university/programs/1438?lang=ru" target="_blank" rel="noopener noreferrer">Изучить программу КазНУ</a>
+        </div>
+        <div class="career-route">
+          <p class="eyebrow">КАК МОЖЕТ ВЫГЛЯДЕТЬ ТВОЙ МАРШРУТ</p>
+          <ol>
+            <li><h4>Школа и ЕНТ</h4><p>Профильные предметы для группы B054 «Физика» — <strong>математика и физика</strong>. Начни с крепкой школьной базы.</p></li>
+            <li><h4>Бакалавриат</h4><p>Изучай физику и астрономию, пробуй программирование, наблюдения и первые исследовательские проекты.</p></li>
+            <li><h4>Магистратура и докторантура</h4><p>Продолжение пути для углублённой специализации и научной карьеры. Для многих исследовательских позиций требуется PhD.</p></li>
+          </ol>
+          <p class="career-admissions">Проверь условия приёма на свой год: сроки, документы и требования публикует <a href="https://welcome.kaznu.kz/" target="_blank" rel="noopener noreferrer">приёмная комиссия КазНУ</a>.</p>
+          <a class="career-source" href="https://testcenter.kz/upload/iblock/56b/kazakhskiy_russkiy_Matematika_Fizika.pdf" target="_blank" rel="noopener noreferrer">НЦТ · профильные предметы ЕНТ (PDF)</a>
+        </div>
+      </div>
+
+      <div id="career-work" class="career-work" aria-labelledby="career-work-title">
+        <div class="career-subheading"><h3 id="career-work-title">Кем работать</h3><p>Наука, образование и технологии.<br>Направление зависит от твоей специализации и опыта.</p></div>
+        <div class="career-jobs">
+          <article><p class="eyebrow">ИССЛЕДОВАТЬ</p><h4>Научный<br> сотрудник</h4><p>Изучать звёзды и галактики, обрабатывать наблюдения. Один из работодателей, указанных КазНУ, — Астрофизический институт имени В. Г. Фесенкова.</p></article>
+          <article><p class="eyebrow">ОБЪЯСНЯТЬ</p><h4>Преподаватель</h4><p>Учить физике и астрономии. Требования зависят от учреждения; для преподавания и исследований в вузе обычно нужна научная степень.</p></article>
+          <article><p class="eyebrow">НАХОДИТЬ ЗАКОНОМЕРНОСТИ</p><h4>Аналитик данных<br> или программист</h4><p>Работать с данными и создавать программы. Математическую базу дополняют практикой программирования, статистикой и портфолио проектов.</p></article>
+          <article><p class="eyebrow">СОЗДАВАТЬ ТЕХНОЛОГИИ</p><h4>Специалист<br> космической отрасли</h4><p>Участвовать в обработке космических данных, моделировании и разработке ПО. Конкретная роль может требовать дополнительной технической подготовки.</p></article>
+        </div>
+        <p class="career-evidence">О направлениях работы: <a href="https://farabi.university/programs/1438?lang=ru" target="_blank" rel="noopener noreferrer">работодатели выпускников КазНУ</a> и <a href="https://aas.org/careers/career-in-astronomy" target="_blank" rel="noopener noreferrer">карьерный гид Американского астрономического общества (AAS, на английском)</a>.</p>
+      </div>
+
+      <div id="career-myths" class="career-myths" aria-labelledby="career-myths-title">
+        <div class="career-myth-intro"><p class="eyebrow">ПРОВЕРИМ СОМНЕНИЯ</p><h3 id="career-myths-title">Миф<br><em>или факт?</em></h3><p>Не нужно знать всё заранее.<br>Знания и навыки растут с практикой.</p></div>
+        <div class="career-questions">
+          <details open><summary><span>«Астрофизика — только для гениев»</span><i aria-hidden="true">+</i></summary><div class="career-answer"><span class="career-verdict">Миф</span><p>Это профессия, которой учатся. Математика, физика, программирование и умение решать задачи развиваются постепенно. Важно быть готовым учиться и разбираться в сложном.</p></div></details>
+          <details><summary><span>«Астрофизик только смотрит в телескоп»</span><i aria-hidden="true">+</i></summary><div class="career-answer"><span class="career-verdict">Миф</span><p>Значительная часть исследований — анализ данных, написание кода, расчёты и работа в команде. Наблюдения — одна из составляющих профессии.</p></div></details>
+          <details><summary><span>«Эти навыки нужны и за пределами науки»</span><i aria-hidden="true">+</i></summary><div class="career-answer"><span class="career-verdict">Факт</span><p>Подготовка в физике и астрономии может стать основой для работы с данными, разработки ПО и космических технологий. Для перехода в конкретную роль нужны профильные навыки и опыт.</p></div></details>
+          <a class="career-source" href="https://aas.org/careers/career-in-astronomy" target="_blank" rel="noopener noreferrer">Основа объяснений · AAS: навыки и образование</a>
+        </div>
+      </div>
+      <div class="career-first-step"><div><p class="eyebrow">ТВОЙ ПЕРВЫЙ ШАГ</p><p>Выбери один вопрос о космосе. Попробуй разобраться в нём — и посмотри, хочется ли узнать больше.</p></div><a class="button button-outline" href="#explore">Найти свой вопрос в атласе</a></div>
+      <p class="career-checked">Источники раздела проверены 2 декабря 2026 года.</p>
     </section>
 
     <section id="observatory" class="section observatory-section" aria-labelledby="observatory-title">

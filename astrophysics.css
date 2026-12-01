@@ -1,0 +1,83 @@
+/* A career route using the atlas's existing typefaces and night palette. */
+.hero-career-link{display:block;width:fit-content;max-width:390px;margin-top:23px;font-size:14px;line-height:1.8;color:#c0bed0}
+.hero-career-link span{color:var(--gold);border-bottom:1px solid #ffd27a55;white-space:nowrap}
+.hero-career-link:hover span{border-color:var(--gold)}
+.site-header #main-nav{gap:clamp(14px,1.6vw,27px)}
+.career-section{padding-top:125px;padding-bottom:95px;background:radial-gradient(ellipse at 0 30%,#5845931c,transparent 58%);border-top:1px solid var(--line)}
+.career-section :is(p,li){font-size:16px;line-height:1.85}
+.career-section .eyebrow{font-size:12px;line-height:1.7;letter-spacing:.14em}
+.career-intro{max-width:395px;color:#c0bed0}
+.career-jumps{position:static;display:flex;flex-wrap:wrap;gap:12px 28px;padding:0 0 27px;background:none;border:0;border-bottom:1px solid var(--line);margin-bottom:42px}
+.career-jumps a{font-size:14px;color:var(--gold);padding:7px 0}
+.career-jumps a:hover{text-decoration:underline;text-underline-offset:6px}
+.career-section :is(#career-study,#career-work,#career-myths){scroll-margin-top:35px}
+.career-study{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.career-university{position:relative;padding:35px;border:1px solid #b4a0d43d;background:linear-gradient(135deg,#171630aa,#0b103044)}
+.career-university h3{font-size:clamp(37px,3.5vw,53px);line-height:1.08;margin:23px 0 25px}
+.career-university .career-program{font-size:22px;color:var(--white);line-height:1.4;margin-bottom:4px}
+.career-university .career-code{font-size:14px;color:var(--gold);margin-bottom:22px}
+.career-university>p:not(.eyebrow):not(.career-program):not(.career-code){color:#c0bed0}
+.career-university .button{font-size:14px;margin-top:29px;justify-content:center;padding:15px 20px}
+.career-route{padding-top:8px}
+.career-route ol{list-style:none;margin:25px 0 23px;padding:0 0 0 24px;border-left:1px solid #b7a5df40}
+.career-route li{position:relative;padding:0 0 27px}
+.career-route li:last-child{padding-bottom:0}
+.career-route li:before{content:'';position:absolute;left:-29px;top:9px;width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px var(--space)}
+.career-section h4{font:400 29px/1.15 var(--serif);margin:0 0 12px}
+.career-route li p{color:#bfb7ce}
+.career-route strong{color:var(--white);font-weight:500}
+.career-section .career-admissions{font-size:14px;color:#bfb7ce}
+.career-section a:not(.button):not(.hero-career-link){text-underline-offset:4px}
+.career-admissions a,.career-evidence a{color:#dfd5f1;text-decoration:underline;text-decoration-color:#b4a0d455}
+.career-section .career-source{display:inline-block;font-size:14px;line-height:1.8;color:var(--gold);margin-top:15px;text-decoration:underline;text-decoration-color:#ffd27a55}
+.career-work{margin-top:75px}
+.career-subheading{display:flex;align-items:end;justify-content:space-between;gap:35px;margin-bottom:32px}
+.career-subheading h3{font-size:clamp(38px,4vw,53px)}
+.career-subheading p{max-width:480px;color:#bfb7ce}
+.career-jobs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:25px}
+.career-jobs article{min-width:0;border-top:1px solid #b4a0d455;padding-top:23px}
+.career-jobs .eyebrow{font-size:11px;letter-spacing:.08em;min-height:38px;color:var(--gold)}
+.career-jobs h4{font-size:30px;min-height:80px;margin:15px 0}
+.career-jobs article>p:last-child{color:#bfb7ce}
+.career-section .career-evidence{font-size:14px;color:#a7a1b9;margin-top:28px}
+.career-myths{display:grid;grid-template-columns:.8fr 1.2fr;gap:65px;padding-top:58px;margin-top:65px;border-top:1px solid var(--line)}
+.career-myth-intro h3{font-size:clamp(48px,5vw,70px);line-height:1;margin:22px 0}
+.career-myth-intro>p:last-child{color:#bfb7ce}
+.career-questions summary{font-size:16px;line-height:1.6;gap:25px;min-height:70px;padding:20px 0}
+.career-questions summary>span:first-child{color:var(--white)}
+.career-questions summary i{font-size:25px;flex-shrink:0;color:var(--gold)}
+.career-questions .career-answer{padding:0 0 23px}
+.career-verdict{display:inline-block;color:var(--gold);font-size:14px;margin-bottom:9px}
+.career-questions .career-answer p{font-size:16px;line-height:1.85;margin:0;color:#bfb7ce}
+.career-first-step{display:flex;gap:35px;align-items:center;justify-content:space-between;margin-top:60px;padding:28px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.career-first-step>div{max-width:660px}
+.career-first-step .eyebrow{color:var(--gold);margin-bottom:10px}
+.career-first-step .button{font-size:14px;text-align:center;justify-content:center;flex-shrink:0;max-width:300px}
+.career-section .career-checked{font-size:12px;color:#a7a1b9;margin-top:22px}
+@media(min-width:1001px) and (max-width:1350px){.site-header .header-note{display:none}.site-header #main-nav{gap:20px}}
+@media(max-width:1100px){.career-study{gap:35px}.career-jobs{grid-template-columns:repeat(2,minmax(0,1fr));gap:35px}.career-jobs .eyebrow{min-height:0}.career-jobs h4{min-height:70px}.career-first-step{align-items:start;flex-direction:column}.career-myths{gap:40px}}
+@media(max-width:700px){
+  .hero-career-link{font-size:14px;max-width:300px;margin-top:19px}
+  .hero-career-link span{white-space:normal}
+  .career-section{padding-top:75px;padding-bottom:70px}
+  .career-section .section-heading .eyebrow{font-size:11px;letter-spacing:.1em}
+  .career-intro{margin-top:25px}
+  .career-jumps{position:static;display:flex;padding:0 0 22px;margin-bottom:28px;gap:8px 23px}
+  .career-study,.career-myths{grid-template-columns:1fr;gap:30px}
+  .career-university{padding:25px 22px}
+  .career-university h3{font-size:40px}
+  .career-route{padding-top:0}
+  .career-route ol{margin-top:25px}
+  .career-work{margin-top:50px}
+  .career-subheading{display:block;margin-bottom:26px}
+  .career-subheading p{margin-top:19px}
+  .career-jobs{grid-template-columns:1fr;gap:27px}
+  .career-jobs h4{min-height:0;margin:13px 0 16px;font-size:32px}
+  .career-jobs h4 br{display:none}
+  .career-jobs .eyebrow{font-size:11px}
+  .career-myths{margin-top:45px;padding-top:38px}
+  .career-myth-intro h3{font-size:54px}
+  .career-questions summary{font-size:16px;gap:18px}
+  .career-first-step{margin-top:40px;gap:23px}
+  .career-first-step .button{width:100%;max-width:none}
+}
